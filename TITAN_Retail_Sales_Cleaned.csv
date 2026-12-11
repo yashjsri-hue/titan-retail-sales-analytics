@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Product,Category,City,Unit_Price_INR,Quantity,Discount_Percent,Payment_Method,Sales_Channel,Customer_Type
+TIT1001,21-08-2026,Optical Frames,Eyewear,Mumbai,5400,1,0,UPI,Online,Returning
+TIT1002,31-05-2026,Reading Glasses,Eyewear,Delhi,1600,2,15,Card,Store,Returning
+TIT1003,17-03-2026,Necklace,Jewellery,Pune,21700,2,5,Cash,Online,New
+TIT1004,29-04-2026,Sunglasses,Eyewear,Pune,3700,2,10,Net Banking,Store,Returning
+TIT1005,15-01-2026,Reading Glasses,Eyewear,Delhi,1700,1,5,UPI,Online,Returning
+TIT1006,04-05-2026,Optical Frames,Eyewear,Pune,4700,3,15,Card,Online,New
+TIT1007,12-08-2026,Luxury Watch,Watches,Hyderabad,16800,1,5,Card,Store,Returning
+TIT1008,26-09-2026,Sunglasses,Eyewear,Unknown,3700,1,5,Card,Online,New
+TIT1009,03-01-2026,Optical Frames,Eyewear,Bengaluru,4600,1,15,Net Banking,Online,Returning
+TIT1010,09-07-2026,Sunglasses,Eyewear,Pune,3400,2,5,UPI,Store,New
+TIT1011,13-09-2026,Optical Frames,Eyewear,Delhi,5000,1,0,Cash,Online,Returning
+TIT1012,26-05-2026,Bracelet,Jewellery,Hyderabad,7900,1,0,UPI,Store,New
+TIT1013,04-04-2026,Sunglasses,Eyewear,Hyderabad,3100,1,15,Card,Store,Returning
+TIT1014,16-05-2026,Necklace,Jewellery,Delhi,22800,2,5,Net Banking,Store,New
+TIT1015,04-06-2026,Analog Watch,Watches,Bengaluru,4700,1,10,UPI,Online,Returning
+TIT1016,08-05-2026,Smart Watch,Watches,Mumbai,8300,2,0,Card,Online,Returning
+TIT1017,18-11-2026,Bracelet,Jewellery,Mumbai,8100,1,0,Net Banking,Store,Returning
+TIT1018,28-08-2026,Luxury Watch,Watches,Bengaluru,19200,3,0,Card,Online,New
+TIT1019,09-03-2026,Smart Watch,Watches,Bengaluru,8400,3,10,Card,Online,Returning
+TIT1020,29-08-2026,Smart Watch,Watches,Bengaluru,9000,3,5,Card,Store,Returning
+TIT1021,19-05-2026,Ring,Jewellery,Bengaluru,10800,2,10,UPI,Store,New
+TIT1022,16-07-2026,Necklace,Jewellery,Bengaluru,19900,1,0,UPI,Store,Returning
+TIT1023,08-01-2026,Necklace,Jewellery,Pune,22400,1,0,Net Banking,Store,New
+TIT1024,13-06-2026,Sunglasses,Eyewear,Delhi,3400,1,10,Unknown,Store,Returning
+TIT1025,23-06-2026,Bracelet,Jewellery,Hyderabad,8600,1,5,Card,Store,New
+TIT1026,05-07-2026,Sunglasses,Eyewear,Mumbai,3100,3,0,UPI,Online,Returning
+TIT1027,14-09-2026,Analog Watch,Watches,Mumbai,4700,2,15,UPI,Online,Returning
+TIT1028,04-05-2026,Analog Watch,Watches,Mumbai,4500,1,5,Net Banking,Store,Returning
+TIT1029,22-06-2026,Ring,Jewellery,Hyderabad,11300,3,10,Card,Online,Returning
+TIT1030,28-11-2026,Smart Watch,Watches,Pune,8300,1,15,Net Banking,Store,Returning
+TIT1031,16-04-2026,Wallet,Accessories,Pune,2500,3,5,Net Banking,Store,Returning
+TIT1032,29-03-2026,Bracelet,Jewellery,Pune,9500,1,0,Net Banking,Online,New
+TIT1033,01-03-2026,Analog Watch,Watches,Mumbai,4100,2,10,Cash,Online,Returning
+TIT1034,21-11-2026,Analog Watch,Watches,Delhi,4700,1,0,Cash,Store,New
+TIT1035,15-08-2026,Analog Watch,Watches,Hyderabad,4100,1,0,UPI,Store,Returning
+TIT1036,26-09-2026,Reading Glasses,Eyewear,Pune,1600,2,15,Cash,Store,Returning
+TIT1037,13-05-2026,Smart Watch,Watches,Hyderabad,9300,1,0,Card,Store,New
+TIT1038,05-11-2026,Sunglasses,Eyewear,Delhi,3300,3,15,UPI,Online,Returning
+TIT1039,20-05-2026,Bracelet,Jewellery,Pune,8200,1,10,Net Banking,Store,Returning
+TIT1040,20-09-2026,Belt,Accessories,Hyderabad,1700,2,10,UPI,Online,New
+TIT1041,27-06-2026,Sunglasses,Eyewear,Bengaluru,3200,2,0,Cash,Online,Returning
+TIT1042,23-05-2026,Ring,Jewellery,Pune,11600,1,15,Cash,Online,Returning
+TIT1043,07-09-2026,Necklace,Jewellery,Hyderabad,20600,1,15,Net Banking,Online,New
+TIT1044,03-10-2026,Smart Watch,Watches,Mumbai,7700,2,0,Card,Online,New
+TIT1045,21-02-2026,Perfume,Accessories,Delhi,3000,1,5,UPI,Online,New
+TIT1046,17-07-2026,Analog Watch,Watches,Delhi,4000,1,5,Cash,Online,New
+TIT1047,12-10-2026,Bracelet,Jewellery,Delhi,9800,2,10,UPI,Store,New
+TIT1048,20-05-2026,Analog Watch,Watches,Mumbai,4500,1,15,UPI,Store,New
+TIT1049,18-01-2026,Bracelet,Jewellery,Delhi,9700,1,0,Net Banking,Online,New
+TIT1050,25-09-2026,Reading Glasses,Eyewear,Delhi,2000,3,0,Net Banking,Online,Returning
+TIT1051,21-06-2026,Reading Glasses,Eyewear,Hyderabad,1800,1,0,Net Banking,Online,New
+TIT1052,16-02-2026,Bracelet,Jewellery,Delhi,8400,2,0,Card,Store,New
+TIT1053,20-04-2026,Smart Watch,Watches,Delhi,8200,1,10,Card,Store,Returning
+TIT1054,10-06-2026,Luxury Watch,Watches,Bengaluru,19700,3,15,Card,Store,Returning
+TIT1055,27-06-2026,Optical Frames,Eyewear,Bengaluru,5300,2,5,Cash,Store,New
+TIT1056,15-10-2026,Sunglasses,Eyewear,Hyderabad,3600,1,5,UPI,Online,Returning
+TIT1057,09-11-2026,Smart Watch,Watches,Bengaluru,7600,2,5,UPI,Online,Returning
+TIT1058,23-09-2026,Optical Frames,Eyewear,Hyderabad,5300,2,15,Net Banking,Store,New
+TIT1059,27-02-2026,Ring,Jewellery,Pune,12300,1,0,Cash,Online,Returning
+TIT1060,24-09-2026,Bracelet,Jewellery,Delhi,9500,2,15,Card,Store,Returning
+TIT1061,30-01-2026,Belt,Accessories,Delhi,1600,1,10,Cash,Online,New
+TIT1062,28-10-2026,Sunglasses,Eyewear,Hyderabad,3300,2,10,Net Banking,Online,New
+TIT1063,19-02-2026,Necklace,Jewellery,Pune,20100,1,15,Net Banking,Online,New
+TIT1064,09-11-2026,Ring,Jewellery,Mumbai,12100,2,15,Net Banking,Online,New
+TIT1065,14-11-2026,Necklace,Jewellery,Delhi,23100,3,15,UPI,Store,Returning
+TIT1066,18-08-2026,Ring,Jewellery,Delhi,12200,1,0,UPI,Store,New
+TIT1067,28-05-2026,Optical Frames,Eyewear,Pune,4900,1,0,Card,Online,Returning
+TIT1068,21-10-2026,Optical Frames,Eyewear,Bengaluru,5500,1,0,Card,Online,Returning
+TIT1069,06-08-2026,Smart Watch,Watches,Bengaluru,8800,3,0,UPI,Online,Returning
+TIT1070,17-09-2026,Analog Watch,Watches,Hyderabad,4100,1,15,UPI,Store,Returning
+TIT1071,18-01-2026,Reading Glasses,Eyewear,Hyderabad,1500,1,0,Cash,Online,Returning
+TIT1072,25-09-2026,Analog Watch,Watches,Hyderabad,4000,3,10,Net Banking,Store,Returning
+TIT1073,09-03-2026,Reading Glasses,Eyewear,Pune,1600,3,5,UPI,Online,Returning
+TIT1074,21-02-2026,Optical Frames,Eyewear,Hyderabad,5400,2,5,Cash,Store,New
+TIT1075,24-07-2026,Analog Watch,Watches,Delhi,5000,2,10,UPI,Store,Returning
+TIT1076,27-02-2026,Analog Watch,Watches,Mumbai,4700,3,5,UPI,Online,New
+TIT1077,01-08-2026,Perfume,Accessories,Hyderabad,3400,1,0,Cash,Store,New
+TIT1078,22-08-2026,Perfume,Accessories,Mumbai,3200,1,5,Cash,Store,Returning
+TIT1079,08-06-2026,Smart Watch,Watches,Pune,8300,2,15,UPI,Online,New
+TIT1080,24-07-2026,Analog Watch,Watches,Delhi,4400,1,10,Cash,Online,New
+TIT1081,16-04-2026,Bracelet,Jewellery,Hyderabad,9100,1,10,UPI,Store,New
+TIT1082,08-07-2026,Ring,Jewellery,Delhi,-4500,1,0,Cash,Online,Returning
+TIT1083,03-07-2026,Optical Frames,Eyewear,Pune,5300,1,0,Card,Online,Returning
+TIT1084,24-10-2026,Bracelet,Jewellery,Pune,9500,2,5,Net Banking,Online,Returning
+TIT1085,07-10-2026,Ring,Jewellery,Mumbai,11400,2,5,Card,Store,New
+TIT1086,04-04-2026,Luxury Watch,Watches,Delhi,16000,3,0,Card,Store,New
+TIT1087,04-10-2026,Ring,Jewellery,Bengaluru,10600,2,5,Net Banking,Store,New
+TIT1088,02-05-2026,Analog Watch,Watches,Delhi,4000,2,5,Net Banking,Store,Returning
+TIT1089,24-08-2026,Optical Frames,Eyewear,Bengaluru,5200,1,0,Card,Online,Returning
+TIT1090,24-02-2026,Luxury Watch,Watches,Bengaluru,18100,1,5,UPI,Store,Returning
+TIT1091,27-11-2026,Belt,Accessories,Bengaluru,1900,2,15,UPI,Online,New
+TIT1092,25-05-2026,Ring,Jewellery,Delhi,12700,1,0,Card,Online,New
+TIT1093,19-03-2026,Analog Watch,Watches,Pune,4000,3,10,Card,Store,New
+TIT1094,23-03-2026,Bracelet,Jewellery,Hyderabad,8100,1,0,Net Banking,Online,Returning
+TIT1095,20-01-2026,Necklace,Jewellery,Bengaluru,23300,0,10,Card,Online,Returning
+TIT1096,14-09-2026,Bracelet,Jewellery,Bengaluru,8900,3,5,Net Banking,Store,Returning
+TIT1097,24-04-2026,Wallet,Accessories,Delhi,2700,2,0,Card,Online,Returning
+TIT1098,30-07-2026,Analog Watch,Watches,Mumbai,4900,1,10,UPI,Store,New
+TIT1099,30-05-2026,Analog Watch,Watches,Delhi,4900,1,10,Card,Store,Returning
+TIT1100,31-07-2026,Smart Watch,Watches,Bengaluru,8900,1,5,Net Banking,Online,Returning
